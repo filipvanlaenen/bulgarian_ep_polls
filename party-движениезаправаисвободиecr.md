@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 6.3% | 5.1–7.7% | 4.8–8.1% | 4.5–8.5% | 4.0–9.1% |
+| N/A | [Poll Average](average.html) | 6.3% | 5.1–7.6% | 4.8–8.0% | 4.5–8.4% | 4.1–9.0% |
+| [16–30 November 2026](2026-11-30-Алфарисърч.html) | Алфа рисърч | 6.1% | 5.2–7.3% | 4.9–7.6% | 4.7–7.9% | 4.3–8.5% |
 | [14–22 November 2026](2026-11-22-МаркетЛИНКС.html) | Маркет ЛИНКС <br> bTV | 5.5% | 4.6–6.6% | 4.4–7.0% | 4.2–7.2% | 3.8–7.8% |
 | [14–21 November 2026](2026-11-21-Тренд.html) | Тренд <br> 24 часа | 6.2% | 5.3–7.3% | 5.1–7.6% | 4.9–7.9% | 4.5–8.4% |
 | [14–22 October 2026](2026-10-22-GallupInternational.html) | Gallup International | 7.1% | 6.2–8.3% | 5.9–8.6% | 5.7–8.9% | 5.2–9.5% |
@@ -93,10 +94,10 @@ The following table shows the probability mass function per percentage block of 
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0% | 100% |  |
 | 3.5–4.5% | 3% | 100% |  |
-| 4.5–5.5% | 19% | 97% |  |
-| 5.5–6.5% | 36% | 78% | Median |
-| 6.5–7.5% | 28% | 42% |  |
-| 7.5–8.5% | 11% | 13% |  |
+| 4.5–5.5% | 20% | 97% |  |
+| 5.5–6.5% | 39% | 78% | Median |
+| 6.5–7.5% | 28% | 39% |  |
+| 7.5–8.5% | 10% | 11% |  |
 | 8.5–9.5% | 2% | 2% |  |
 | 9.5–10.5% | 0.1% | 0.1% |  |
 | 10.5–11.5% | 0% | 0% |  |
@@ -110,7 +111,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
+| N/A | [Poll Average](average.html) | 1 | 0–1 | 0–2 | 0–2 | 0–2 |
+| [16–30 November 2026](2026-11-30-Алфарисърч.html) | Алфа рисърч | 1 | 0–1 | 0–1 | 0–1 | 0–2 |
 | [14–22 November 2026](2026-11-22-МаркетЛИНКС.html) | Маркет ЛИНКС <br> bTV | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [14–21 November 2026](2026-11-21-Тренд.html) | Тренд <br> 24 часа | 1 | 0–1 | 0–2 | 0–2 | 0–2 |
 | [14–22 October 2026](2026-10-22-GallupInternational.html) | Gallup International | 1 | 1–2 | 1–2 | 0–2 | 0–2 |
@@ -190,9 +192,9 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 34% | 100% | Last Result |
-| 1 | 56% | 66% | Median |
-| 2 | 11% | 11% |  |
+| 0 | 35% | 100% | Last Result |
+| 1 | 57% | 65% | Median |
+| 2 | 8% | 8% |  |
 | 3 | 0% | 0% |  |
 
 
