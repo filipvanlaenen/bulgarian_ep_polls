@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 2.3% | 1.7–2.9% | 1.6–3.1% | 1.5–3.3% | 1.3–3.7% |
+| [26 November–6 December 2026](2026-12-06-Мяра.html) | Мяра | 0.0% | N/A | N/A | N/A | N/A |
 | [16–30 November 2026](2026-11-30-Алфарисърч.html) | Алфа рисърч | 0.0% | N/A | N/A | N/A | N/A |
 | [14–22 November 2026](2026-11-22-МаркетЛИНКС.html) | Маркет ЛИНКС <br> bTV | 0.0% | N/A | N/A | N/A | N/A |
 | [14–21 November 2026](2026-11-21-Тренд.html) | Тренд <br> 24 часа | 2.2% | 1.7–2.9% | 1.6–3.1% | 1.4–3.3% | 1.2–3.7% |
@@ -106,6 +107,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [26 November–6 December 2026](2026-12-06-Мяра.html) | Мяра |  |  |  |  |  |
 | [16–30 November 2026](2026-11-30-Алфарисърч.html) | Алфа рисърч |  |  |  |  |  |
 | [14–22 November 2026](2026-11-22-МаркетЛИНКС.html) | Маркет ЛИНКС <br> bTV |  |  |  |  |  |
 | [14–21 November 2026](2026-11-21-Тренд.html) | Тренд <br> 24 часа | 0 | 0 | 0 | 0 | 0 |
