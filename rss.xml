@@ -8,7 +8,37 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/bulgarian_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Mon, 21 Dec 2026 13:03:18 +0100</pubDate>
+    <pubDate>Fri, 25 Dec 2026 18:05:19 +0100</pubDate>
+    <item>
+      <title>Opinion Poll by Маркет ЛИНКС for bTV, 8–20 December 2026 – Seat Projections for the Parties</title>
+      <link>https://filipvanlaenen.github.io/bulgarian_ep_polls/2026-12-20-МаркетЛИНКС.html#seats</link>
+      <description>&lt;ul&gt;&lt;li&gt;Движение за права и свободи (ECR): 0–2 seats&lt;/li&gt;&lt;li&gt;Продължаваме промяната (RE): 1–2 seats&lt;/li&gt;&lt;li&gt;Прогресивна България (NI): 6–8 seats&lt;/li&gt;&lt;li&gt;Възраждане (ESN): 0–1 seats&lt;/li&gt;&lt;li&gt;Демократична България (EPP): 1–2 seats&lt;/li&gt;&lt;li&gt;Граждани за европейско развитие на България (EPP): 2–3 seats&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/bulgarian_ep_polls/2026-12-20-МаркетЛИНКС-seats.png"
+        length="244619"
+        type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 18:05:19 +0100</pubDate>
+      <dc:date>2026-12-25T18:05:19.921749+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Маркет ЛИНКС for bTV, 8–20 December 2026 – Seat Projections for a Selection of Coalitions</title>
+      <link>https://filipvanlaenen.github.io/bulgarian_ep_polls/2026-12-20-МаркетЛИНКС.html#coalitions</link>
+      <description>TBD</description>
+      <enclosure url="https://filipvanlaenen.github.io/bulgarian_ep_polls/2026-12-20-МаркетЛИНКС-coalitions-seats.png"
+        length="251777"
+        type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 18:05:19 +0100</pubDate>
+      <dc:date>2026-12-25T18:05:19.921749+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Маркет ЛИНКС for bTV, 8–20 December 2026 – Voting Intentions</title>
+      <link>https://filipvanlaenen.github.io/bulgarian_ep_polls/2026-12-20-МаркетЛИНКС.html</link>
+      <description>&lt;ul&gt;&lt;li&gt;Движение за права и свободи (ECR): 5.4–8.9%&lt;/li&gt;&lt;li&gt;Продължаваме промяната (RE): 8.0–12.0%&lt;/li&gt;&lt;li&gt;Прогресивна България (NI): 36.4–43.0%&lt;/li&gt;&lt;li&gt;Възраждане (ESN): 4.8–8.1%&lt;/li&gt;&lt;li&gt;Демократична България (EPP): 6.7–10.4%&lt;/li&gt;&lt;li&gt;Граждани за европейско развитие на България (EPP): 12.1–16.8%&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://filipvanlaenen.github.io/bulgarian_ep_polls/2026-12-20-МаркетЛИНКС.png"
+        length="247526"
+        type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 18:05:19 +0100</pubDate>
+      <dc:date>2026-12-25T18:05:19.921749+01:00</dc:date>
+    </item>
     <item>
       <title>Opinion Poll by Мяра, 26 November–6 December 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/bulgarian_ep_polls/2026-12-06-Мяра.html#seats</link>
@@ -549,6 +579,6 @@
       <pubDate>Mon, 27 Jul 2026 13:53:09 +0200</pubDate>
       <dc:date>2026-07-27T13:53:09.156067+02:00</dc:date>
     </item>
-    <dc:date>2026-12-21T13:03:18.075886+01:00</dc:date>
+    <dc:date>2026-12-25T18:05:19.921749+01:00</dc:date>
   </channel>
 </rss>
